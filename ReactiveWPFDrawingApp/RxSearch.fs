@@ -11,10 +11,6 @@ open System.Collections.Generic
 open System.Threading
 open System.Threading.Tasks
 
-//open FSharp.Idioms.PointFree
-//open FSharp.Literals.Literal
-//open FSharp.Control.Reactive
-
 open System.Reactive
 open System.Reactive.Disposables
 open System.Reactive.Observable.Aliases

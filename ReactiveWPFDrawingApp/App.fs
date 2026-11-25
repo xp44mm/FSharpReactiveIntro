@@ -12,4 +12,4 @@ let main _ =
 
     let app = App()
     let startup = FirstMetroWindowXaml ()
-    app.Run(startup) // Returns application's exit code.
+    app.Run(startup)

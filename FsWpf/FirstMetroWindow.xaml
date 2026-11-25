@@ -1,0 +1,14 @@
+﻿<mah:MetroWindow
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    xmlns:mah="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
+    Title="MainWindow" Width="800" Height="450" WindowStartupLocation="CenterScreen"
+    >
+    <DockPanel>
+        <Button Name="btn" Margin="30">Please click me.</Button>
+    </DockPanel>
+
+</mah:MetroWindow>
